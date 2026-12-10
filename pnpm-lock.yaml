@@ -124,8 +124,8 @@ catalogs:
       specifier: ^5.12.6
       version: 5.12.8
     hono:
-      specifier: ^4.11.4
-      version: 4.12.9
+      specifier: ^4.13.16
+      version: 4.13.24
     raw-body:
       specifier: ^3.0.0
       version: 3.0.2
@@ -322,7 +322,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: catalog:runtimeServerOnly
-        version: 2.1.5(hono@4.12.9)
+        version: 2.1.5(hono@4.13.24)
       '@mcp-examples/shared':
         specifier: workspace:^
         version: link:shared
@@ -385,7 +385,7 @@ importers:
         version: 5.12.8
       hono:
         specifier: catalog:runtimeServerOnly
-        version: 4.12.9
+        version: 4.13.24
       open:
         specifier: ^11.0.0
         version: 11.0.0
@@ -463,7 +463,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: catalog:runtimeServerOnly
-        version: 2.1.5(hono@4.12.9)
+        version: 2.1.5(hono@4.13.24)
       '@mcp-examples/shared':
         specifier: workspace:*
         version: link:../shared
@@ -535,7 +535,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: catalog:runtimeServerOnly
-        version: 2.1.5(hono@4.12.9)
+        version: 2.1.5(hono@4.13.24)
       '@mcp-examples/shared':
         specifier: workspace:*
         version: link:../shared
@@ -560,7 +560,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: catalog:runtimeServerOnly
-        version: 2.1.5(hono@4.12.9)
+        version: 2.1.5(hono@4.13.24)
       '@mcp-examples/shared':
         specifier: workspace:*
         version: link:../shared
@@ -582,7 +582,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: catalog:runtimeServerOnly
-        version: 2.1.5(hono@4.12.9)
+        version: 2.1.5(hono@4.13.24)
       '@mcp-examples/shared':
         specifier: workspace:*
         version: link:../shared
@@ -629,7 +629,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: catalog:runtimeServerOnly
-        version: 2.1.5(hono@4.12.9)
+        version: 2.1.5(hono@4.13.24)
       '@mcp-examples/shared':
         specifier: workspace:*
         version: link:../shared
@@ -673,7 +673,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: catalog:runtimeServerOnly
-        version: 2.1.5(hono@4.12.9)
+        version: 2.1.5(hono@4.13.24)
       '@mcp-examples/shared':
         specifier: workspace:*
         version: link:../shared
@@ -698,7 +698,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: catalog:runtimeServerOnly
-        version: 2.1.5(hono@4.12.9)
+        version: 2.1.5(hono@4.13.24)
       '@mcp-examples/shared':
         specifier: workspace:*
         version: link:../shared
@@ -757,7 +757,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: catalog:runtimeServerOnly
-        version: 2.1.5(hono@4.12.9)
+        version: 2.1.5(hono@4.13.24)
       '@mcp-examples/shared':
         specifier: workspace:*
         version: link:../shared
@@ -841,7 +841,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: catalog:runtimeServerOnly
-        version: 2.1.5(hono@4.12.9)
+        version: 2.1.5(hono@4.13.24)
       '@mcp-examples/shared':
         specifier: workspace:*
         version: link:../shared
@@ -881,7 +881,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: catalog:runtimeServerOnly
-        version: 2.1.5(hono@4.12.9)
+        version: 2.1.5(hono@4.13.24)
       '@mcp-examples/shared':
         specifier: workspace:*
         version: link:../shared
@@ -906,7 +906,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: catalog:runtimeServerOnly
-        version: 2.1.5(hono@4.12.9)
+        version: 2.1.5(hono@4.13.24)
       '@mcp-examples/shared':
         specifier: workspace:*
         version: link:../shared
@@ -965,7 +965,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: catalog:runtimeServerOnly
-        version: 2.1.5(hono@4.12.9)
+        version: 2.1.5(hono@4.13.24)
       '@mcp-examples/shared':
         specifier: workspace:*
         version: link:../shared
@@ -987,7 +987,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: catalog:runtimeServerOnly
-        version: 2.1.5(hono@4.12.9)
+        version: 2.1.5(hono@4.13.24)
       '@mcp-examples/shared':
         specifier: workspace:*
         version: link:../shared
@@ -1012,7 +1012,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: catalog:runtimeServerOnly
-        version: 2.1.5(hono@4.12.9)
+        version: 2.1.5(hono@4.13.24)
       '@mcp-examples/shared':
         specifier: workspace:*
         version: link:../shared
@@ -1163,7 +1163,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: catalog:runtimeServerOnly
-        version: 2.1.5(hono@4.12.9)
+        version: 2.1.5(hono@4.13.24)
       '@mcp-examples/shared':
         specifier: workspace:*
         version: link:../shared
@@ -1241,7 +1241,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: catalog:runtimeServerOnly
-        version: 2.1.5(hono@4.12.9)
+        version: 2.1.5(hono@4.13.24)
       '@mcp-examples/shared':
         specifier: workspace:*
         version: link:../shared
@@ -1266,7 +1266,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: catalog:runtimeServerOnly
-        version: 2.1.5(hono@4.12.9)
+        version: 2.1.5(hono@4.13.24)
       '@mcp-examples/shared':
         specifier: workspace:*
         version: link:../shared
@@ -1291,7 +1291,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: catalog:runtimeServerOnly
-        version: 2.1.5(hono@4.12.9)
+        version: 2.1.5(hono@4.13.24)
       '@mcp-examples/shared':
         specifier: workspace:*
         version: link:../shared
@@ -1316,7 +1316,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: catalog:runtimeServerOnly
-        version: 2.1.5(hono@4.12.9)
+        version: 2.1.5(hono@4.13.24)
       '@mcp-examples/shared':
         specifier: workspace:*
         version: link:../shared
@@ -1341,7 +1341,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: catalog:runtimeServerOnly
-        version: 2.1.5(hono@4.12.9)
+        version: 2.1.5(hono@4.13.24)
       '@mcp-examples/shared':
         specifier: workspace:*
         version: link:../shared
@@ -1363,7 +1363,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: catalog:runtimeServerOnly
-        version: 2.1.5(hono@4.12.9)
+        version: 2.1.5(hono@4.13.24)
       '@mcp-examples/shared':
         specifier: workspace:*
         version: link:../shared
@@ -1781,7 +1781,7 @@ importers:
     dependencies:
       hono:
         specifier: catalog:runtimeServerOnly
-        version: 4.12.9
+        version: 4.13.24
     devDependencies:
       '@eslint/js':
         specifier: catalog:devTools
@@ -1830,10 +1830,10 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: catalog:runtimeServerOnly
-        version: 2.1.5(hono@4.12.9)
+        version: 2.1.5(hono@4.13.24)
       hono:
         specifier: catalog:runtimeServerOnly
-        version: 4.12.9
+        version: 4.13.24
     devDependencies:
       '@eslint/js':
         specifier: catalog:devTools
@@ -2106,7 +2106,7 @@ importers:
     devDependencies:
       '@hono/node-server':
         specifier: catalog:runtimeServerOnly
-        version: 2.1.5(hono@4.12.9)
+        version: 2.1.5(hono@4.13.24)
       '@modelcontextprotocol/client':
         specifier: workspace:^
         version: link:../../packages/client
@@ -2178,7 +2178,7 @@ importers:
         version: 5.12.8
       hono:
         specifier: catalog:runtimeServerOnly
-        version: 4.12.9
+        version: 4.13.24
       jose:
         specifier: catalog:runtimeClientOnly
         version: 6.2.2
@@ -5775,6 +5775,10 @@ packages:
     resolution: {integrity: sha512-wy3T8Zm2bsEvxKZM5w21VdHDDcwVS1yUFFY6i8UobSsKfFceT7TOwhbhfKsDyx7tYQlmRM5FLpIuYvNFyjctiA==}
     engines: {node: '>=16.9.0'}
 
+  hono@4.13.24:
+    resolution: {integrity: sha512-p981GJXImXdtToFBi2P9SiopUeDDqGiFYj/J29F0bNw9QiiTS/pyU5MwA2VhJCOdg0BD9rCamVrxVSv23PxPeg==}
+    engines: {node: '>=16.9.0'}
+
   hookable@5.5.3:
     resolution: {integrity: sha512-Yc+BQe8SvoXH1643Qez1zqLRmbA5rCL+sSmk6TVos0LWVfNIB7PGncdlId77WzLGSIB5KaWgTaNTs2lNVEI6VQ==}
 
@@ -8305,9 +8309,9 @@ snapshots:
     dependencies:
       hono: 4.12.9
 
-  '@hono/node-server@2.1.5(hono@4.12.9)':
+  '@hono/node-server@2.1.5(hono@4.13.24)':
     dependencies:
-      hono: 4.12.9
+      hono: 4.13.24
 
   '@humanfs/core@0.19.1': {}
 
@@ -10772,6 +10776,8 @@ snapshots:
       '@types/hast': 3.0.4
 
   hono@4.12.9: {}
+
+  hono@4.13.24: {}
 
   hookable@5.5.3: {}
 
