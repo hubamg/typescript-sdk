@@ -99,8 +99,8 @@ catalogs:
       version: 3.0.0
   runtimeClientOnly:
     cross-spawn:
-      specifier: ^7.0.5
-      version: 7.0.6
+      specifier: ^7.1.1
+      version: 7.1.2
     eventsource:
       specifier: ^3.0.2
       version: 3.0.7
@@ -1391,7 +1391,7 @@ importers:
         version: link:../core
       cross-spawn:
         specifier: catalog:runtimeClientOnly
-        version: 7.0.6
+        version: 7.1.2
       eventsource:
         specifier: catalog:runtimeClientOnly
         version: 3.0.7
@@ -5092,6 +5092,10 @@ packages:
 
   cross-spawn@7.0.6:
     resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+    engines: {node: '>= 8'}
+
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   csstype@3.2.3:
@@ -9843,6 +9847,12 @@ snapshots:
       vary: 1.1.2
 
   cross-spawn@7.0.6:
+    dependencies:
+      path-key: 3.1.1
+      shebang-command: 2.0.0
+      which: 2.0.2
+
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0

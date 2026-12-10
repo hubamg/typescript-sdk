@@ -35,7 +35,7 @@ catalogs:
         vite-tsconfig-paths: ^5.1.4
         vitest: ^4.0.15
     runtimeClientOnly:
-        cross-spawn: ^7.0.5
+        cross-spawn: ^7.1.1
         eventsource: ^3.0.2
         eventsource-parser: ^3.0.8
         jose: ^6.1.3
